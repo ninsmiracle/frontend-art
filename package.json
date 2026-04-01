@@ -1,0 +1,20 @@
+{
+  "name": "candle_letter_paper",
+  "version": "1.0.0",
+  "description": "Fast p5.js creative coding starter for Cursor.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "new": "node scripts/create-sketch.mjs",
+    "export": "node scripts/export-sketch.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "p5": "^1.11.11",
+    "vite": "^8.0.3"
+  }
+}
